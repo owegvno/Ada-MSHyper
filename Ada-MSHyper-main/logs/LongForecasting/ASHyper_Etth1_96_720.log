@@ -1,0 +1,51 @@
+Args in experiment:
+Namespace(CSCM='Bottleneck_Construct', activation='gelu', batch_size=32, c_out=7, checkpoints='./checkpoints/', d_bottleneck=512, d_ff=128, d_layers=1, d_model=512, data='ETTh1', data_path='ETTh1.csv', dec_in=7, des='Exp', devices='0,1,2,3', distil=True, do_predict=False, dropout=0.05, e_layers=2, embed='timeF', embed_type=0, enc_in=7, factor=1, features='M', freq='h', gpu=0, hyper_num=[50, 20, 10], individual=False, inner_size=5, is_training=1, itr=1, k=3, label_len=48, learning_rate=0.005, loss='mse', lradj='type1', model='ASHyper', model_id='ETTh1_96_720', moving_avg=25, n_heads=8, num_workers=10, output_attention=False, patience=3, pred_len=720, root_path='./dataset/', seq_len=96, target='OT', test_flop=False, train_epochs=5, train_only=False, use_amp=False, use_gpu=True, use_multi_gpu=False, window_size=[4, 4])
+Use GPU: cuda:0
+[Info] Number of parameters: 2962653
+>>>>>>>start training : ETTh1_96_720_ASHyper_ETTh1_ftM_sl96_ll48_pl720_dm512_nh8_el2_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 7825
+val 2161
+test 2161
+	iters: 100, epoch: 1 | loss: 0.8404350
+	speed: 0.0655s/iter; left time: 73.3970s
+	iters: 200, epoch: 1 | loss: 0.6568067
+	speed: 0.0387s/iter; left time: 39.5574s
+Epoch: 1 cost time: 12.201685905456543
+Epoch: 1, Steps: 244 | Train Loss: 46.7671542 Vali Loss: 0.4615751 Test Loss: 0.3082092
+Validation loss decreased (inf --> 0.461575).  Saving model ...
+Updating learning rate to 0.005
+	iters: 100, epoch: 2 | loss: 0.5625098
+	speed: 0.1090s/iter; left time: 95.5572s
+	iters: 200, epoch: 2 | loss: 0.5794610
+	speed: 0.0384s/iter; left time: 29.8241s
+Epoch: 2 cost time: 10.111087799072266
+Epoch: 2, Steps: 244 | Train Loss: 0.6362736 Vali Loss: 0.4290645 Test Loss: 0.2760062
+Validation loss decreased (0.461575 --> 0.429064).  Saving model ...
+Updating learning rate to 0.0025
+	iters: 100, epoch: 3 | loss: 0.6483371
+	speed: 0.1106s/iter; left time: 70.0119s
+	iters: 200, epoch: 3 | loss: 0.5662023
+	speed: 0.0393s/iter; left time: 20.9387s
+Epoch: 3 cost time: 10.307323455810547
+Epoch: 3, Steps: 244 | Train Loss: 0.6204777 Vali Loss: 0.4161524 Test Loss: 0.2571333
+Validation loss decreased (0.429064 --> 0.416152).  Saving model ...
+Updating learning rate to 0.00125
+	iters: 100, epoch: 4 | loss: 0.5735946
+	speed: 0.1096s/iter; left time: 42.6455s
+	iters: 200, epoch: 4 | loss: 0.6577908
+	speed: 0.0391s/iter; left time: 11.3032s
+Epoch: 4 cost time: 10.285758256912231
+Epoch: 4, Steps: 244 | Train Loss: 0.6149113 Vali Loss: 0.4071676 Test Loss: 0.2451669
+Validation loss decreased (0.416152 --> 0.407168).  Saving model ...
+Updating learning rate to 0.000625
+	iters: 100, epoch: 5 | loss: 0.6431516
+	speed: 0.1203s/iter; left time: 17.4453s
+	iters: 200, epoch: 5 | loss: 0.6344121
+	speed: 0.0446s/iter; left time: 2.0073s
+Epoch: 5 cost time: 11.725680351257324
+Epoch: 5, Steps: 244 | Train Loss: 0.6122164 Vali Loss: 0.4016306 Test Loss: 0.2374576
+Validation loss decreased (0.407168 --> 0.401631).  Saving model ...
+Updating learning rate to 0.0003125
+>>>>>>>testing : ETTh1_96_720_ASHyper_ETTh1_ftM_sl96_ll48_pl720_dm512_nh8_el2_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 2161
+mse:0.5058523416519165, mae:0.4844590425491333

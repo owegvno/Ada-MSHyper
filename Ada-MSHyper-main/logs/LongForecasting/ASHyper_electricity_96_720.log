@@ -1,0 +1,121 @@
+Args in experiment:
+Namespace(CSCM='Bottleneck_Construct', activation='gelu', batch_size=16, c_out=7, checkpoints='./checkpoints/', d_bottleneck=512, d_ff=128, d_layers=1, d_model=512, data='custom', data_path='electricity.csv', dec_in=7, des='Exp', devices='0,1,2,3', distil=True, do_predict=False, dropout=0.05, e_layers=2, embed='timeF', embed_type=0, enc_in=321, factor=1, features='M', freq='h', gpu=0, hyper_num=[50, 20, 10], individual=False, inner_size=5, is_training=1, itr=1, k=3, label_len=48, learning_rate=0.001, loss='mse', lradj='type1', model='ASHyper', model_id='Electricity_96_720', moving_avg=25, n_heads=8, num_workers=10, output_attention=False, patience=3, pred_len=720, root_path='./dataset/', seq_len=96, target='OT', test_flop=False, train_epochs=5, train_only=False, use_amp=False, use_gpu=True, use_multi_gpu=False, window_size=[4, 4])
+Use GPU: cuda:0
+[Info] Number of parameters: 4719797
+>>>>>>>start training : Electricity_96_720_ASHyper_custom_ftM_sl96_ll48_pl720_dm512_nh8_el2_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0>>>>>>>>>>>>>>>>>>>>>>>>>>
+train 14967
+val 4543
+test 4541
+	iters: 100, epoch: 1 | loss: 0.2769547
+	speed: 0.0872s/iter; left time: 399.2305s
+	iters: 200, epoch: 1 | loss: 0.2567669
+	speed: 0.0596s/iter; left time: 266.7240s
+	iters: 300, epoch: 1 | loss: 0.2889531
+	speed: 0.0591s/iter; left time: 258.4145s
+	iters: 400, epoch: 1 | loss: 0.2597082
+	speed: 0.0592s/iter; left time: 252.9353s
+	iters: 500, epoch: 1 | loss: 0.2193903
+	speed: 0.0595s/iter; left time: 248.3828s
+	iters: 600, epoch: 1 | loss: 0.2183124
+	speed: 0.0601s/iter; left time: 244.8001s
+	iters: 700, epoch: 1 | loss: 0.2066800
+	speed: 0.0601s/iter; left time: 238.7657s
+	iters: 800, epoch: 1 | loss: 0.2518162
+	speed: 0.0618s/iter; left time: 239.6239s
+	iters: 900, epoch: 1 | loss: 0.2330649
+	speed: 0.0600s/iter; left time: 226.4265s
+Epoch: 1 cost time: 58.787254333496094
+Epoch: 1, Steps: 935 | Train Loss: 0.2655145 Vali Loss: 0.2322260 Test Loss: 0.4054362
+Validation loss decreased (inf --> 0.232226).  Saving model ...
+Updating learning rate to 0.001
+	iters: 100, epoch: 2 | loss: 0.2429424
+	speed: 0.3770s/iter; left time: 1372.7240s
+	iters: 200, epoch: 2 | loss: 0.2053438
+	speed: 0.0593s/iter; left time: 209.8919s
+	iters: 300, epoch: 2 | loss: 0.2284750
+	speed: 0.0604s/iter; left time: 207.7953s
+	iters: 400, epoch: 2 | loss: 0.2403004
+	speed: 0.0597s/iter; left time: 199.4826s
+	iters: 500, epoch: 2 | loss: 0.2000432
+	speed: 0.0587s/iter; left time: 190.4050s
+	iters: 600, epoch: 2 | loss: 0.2258867
+	speed: 0.0578s/iter; left time: 181.4964s
+	iters: 700, epoch: 2 | loss: 0.1980624
+	speed: 0.0572s/iter; left time: 174.0725s
+	iters: 800, epoch: 2 | loss: 0.2220065
+	speed: 0.0577s/iter; left time: 169.5511s
+	iters: 900, epoch: 2 | loss: 0.2271629
+	speed: 0.0577s/iter; left time: 164.0079s
+Epoch: 2 cost time: 55.739702224731445
+Epoch: 2, Steps: 935 | Train Loss: 0.2239491 Vali Loss: 0.1786863 Test Loss: 0.2223900
+Validation loss decreased (0.232226 --> 0.178686).  Saving model ...
+Updating learning rate to 0.0005
+	iters: 100, epoch: 3 | loss: 0.1979084
+	speed: 0.3782s/iter; left time: 1023.3519s
+	iters: 200, epoch: 3 | loss: 0.2039443
+	speed: 0.0584s/iter; left time: 152.1998s
+	iters: 300, epoch: 3 | loss: 0.2067471
+	speed: 0.0578s/iter; left time: 144.8774s
+	iters: 400, epoch: 3 | loss: 0.2037984
+	speed: 0.0578s/iter; left time: 139.1818s
+	iters: 500, epoch: 3 | loss: 0.2088042
+	speed: 0.0573s/iter; left time: 132.1642s
+	iters: 600, epoch: 3 | loss: 0.1956865
+	speed: 0.0575s/iter; left time: 126.8699s
+	iters: 700, epoch: 3 | loss: 0.2094899
+	speed: 0.0570s/iter; left time: 120.1179s
+	iters: 800, epoch: 3 | loss: 0.2271157
+	speed: 0.0573s/iter; left time: 115.0382s
+	iters: 900, epoch: 3 | loss: 0.2444093
+	speed: 0.0579s/iter; left time: 110.3594s
+Epoch: 3 cost time: 55.01299285888672
+Epoch: 3, Steps: 935 | Train Loss: 0.2132048 Vali Loss: 0.1205310 Test Loss: 0.1528644
+Validation loss decreased (0.178686 --> 0.120531).  Saving model ...
+Updating learning rate to 0.00025
+	iters: 100, epoch: 4 | loss: 0.1878091
+	speed: 0.3726s/iter; left time: 659.9139s
+	iters: 200, epoch: 4 | loss: 0.1960634
+	speed: 0.0585s/iter; left time: 97.8197s
+	iters: 300, epoch: 4 | loss: 0.1954118
+	speed: 0.0582s/iter; left time: 91.4053s
+	iters: 400, epoch: 4 | loss: 0.2144951
+	speed: 0.0583s/iter; left time: 85.7669s
+	iters: 500, epoch: 4 | loss: 0.1982113
+	speed: 0.0578s/iter; left time: 79.2971s
+	iters: 600, epoch: 4 | loss: 0.2098025
+	speed: 0.0578s/iter; left time: 73.4418s
+	iters: 700, epoch: 4 | loss: 0.2025777
+	speed: 0.0578s/iter; left time: 67.6409s
+	iters: 800, epoch: 4 | loss: 0.1984465
+	speed: 0.0579s/iter; left time: 62.0619s
+	iters: 900, epoch: 4 | loss: 0.2261982
+	speed: 0.0583s/iter; left time: 56.6010s
+Epoch: 4 cost time: 55.18381190299988
+Epoch: 4, Steps: 935 | Train Loss: 0.2049783 Vali Loss: 0.1190925 Test Loss: 0.1788957
+Validation loss decreased (0.120531 --> 0.119092).  Saving model ...
+Updating learning rate to 0.000125
+	iters: 100, epoch: 5 | loss: 0.2244171
+	speed: 0.3688s/iter; left time: 308.3201s
+	iters: 200, epoch: 5 | loss: 0.2012983
+	speed: 0.0583s/iter; left time: 42.8877s
+	iters: 300, epoch: 5 | loss: 0.1742373
+	speed: 0.0583s/iter; left time: 37.0843s
+	iters: 400, epoch: 5 | loss: 0.2090201
+	speed: 0.0582s/iter; left time: 31.2218s
+	iters: 500, epoch: 5 | loss: 0.2126697
+	speed: 0.0584s/iter; left time: 25.4557s
+	iters: 600, epoch: 5 | loss: 0.2049845
+	speed: 0.0583s/iter; left time: 19.5811s
+	iters: 700, epoch: 5 | loss: 0.1915863
+	speed: 0.0574s/iter; left time: 13.5477s
+	iters: 800, epoch: 5 | loss: 0.2150825
+	speed: 0.0577s/iter; left time: 7.8436s
+	iters: 900, epoch: 5 | loss: 0.1980309
+	speed: 0.0575s/iter; left time: 2.0706s
+Epoch: 5 cost time: 55.223798513412476
+Epoch: 5, Steps: 935 | Train Loss: 0.2012504 Vali Loss: 0.1128490 Test Loss: 0.1460598
+Validation loss decreased (0.119092 --> 0.112849).  Saving model ...
+Updating learning rate to 6.25e-05
+>>>>>>>testing : Electricity_96_720_ASHyper_custom_ftM_sl96_ll48_pl720_dm512_nh8_el2_dl1_df128_fc1_ebtimeF_dtTrue_Exp_0<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+test 4541
+mse:0.28288379311561584, mae:0.3405912518501282
